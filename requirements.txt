@@ -1,0 +1,5 @@
+openai-whisper
+yt-dlp
+feedparser
+requests
+pyperclip
